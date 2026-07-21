@@ -6,7 +6,12 @@ use Illuminate\Http\Request;
 
 class HomeController extends Controller
 {
-    public function index(){
-        return view('dashboard.index');
-    }
+    public function index()
+{
+    $userName = "Ayush Panchal";
+
+    return view('dashboard.index', compact('stats')[
+        'userName' => $userName
+    ]);
+}
 }

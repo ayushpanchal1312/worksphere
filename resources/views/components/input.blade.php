@@ -7,12 +7,15 @@
 
 <div>
 
-    <label>{{ $label }}</label>
+    @if($label)
+        <label>{{ $label }}</label>
+    @endif
 
     <input
         type="{{ $type }}"
         name="{{ $name }}"
         id="{{ $name }}"
-        placeholder="{{ $placeholder }}">
+        placeholder="{{ $placeholder }}"
+        >
 
 </div>
